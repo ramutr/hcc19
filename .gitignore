@@ -1,0 +1,16 @@
+# never publish keys, secrets, test files or the SoftGPU library
+*.bin
+*.hxs
+*.hex1
+*.hex2
+*.so
+softgpu.h
+softgpu.c
+hexsafe
+hexsafe_plain
+hs_asan
+analyze
+secret*
+back*.txt
+plain.txt
+__pycache__/
