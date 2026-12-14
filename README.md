@@ -42,4 +42,4 @@ CPU cache on x86.
 ## Report findings
 
 Weaknesses, distinguishers and negative results are welcome: open a GitHub issue or write to
-YOUR-ADDRESS.
+your-real-address@example.com.
