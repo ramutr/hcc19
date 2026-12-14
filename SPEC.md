@@ -10,7 +10,7 @@ HCC-19 is an experimental stream cipher that has had no independent security ana
 
 **Intended use.** Only as an extra outer layer on top of a standard authenticated cipher (AES-256-GCM), with its own independent key. If HCC-19 turns out to be weak, the inner layer still protects the data.
 
-**What we ask reviewers to try.** Distinguishers on the full 20 rounds or on reduced rounds; key recovery on reduced rounds; differential, linear, algebraic and related-key analysis; weaknesses in how key, nonce and counter enter the state. Please report findings, including negative ones, to: \[contact address to be added before publication\].
+**What we ask reviewers to try.** Distinguishers on the full 20 rounds or on reduced rounds; key recovery on reduced rounds; differential, linear, algebraic and related-key analysis; weaknesses in how key, nonce and counter enter the state. Please report findings, including negative ones, to: \YOUR-ADDRESS.
 
 Author and affiliation: DATADOCTORZ. Version 0.1, created 14 December 2026.
 
